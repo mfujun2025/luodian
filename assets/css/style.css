@@ -282,4 +282,5 @@ td a { color: var(--brick); font-weight: 600; }
   .timeline-row { grid-template-columns: 84px 30px 1fr; gap: 10px; }
   .footer-grid { grid-template-columns: 1fr; gap: 22px; }
   .footer-bottom { flex-direction: column; }
+  .prose table th, .prose table td { padding: 10px 8px; font-size: 13px; overflow-wrap: anywhere; }
 }
