@@ -284,3 +284,9 @@ td a { color: var(--brick); font-weight: 600; }
   .footer-bottom { flex-direction: column; }
   .prose table th, .prose table td { padding: 10px 8px; font-size: 13px; overflow-wrap: anywhere; }
 }
+
+/* 窄屏：宽表格需横向滑动时给出提示（桌面端隐藏） */
+.table-tip { display: none; }
+@media (max-width: 720px) {
+  .table-tip { display: block; font-size: 12.5px; color: var(--ink-soft); margin: -4px 0 8px; }
+}
